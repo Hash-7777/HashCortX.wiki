@@ -18,15 +18,6 @@ No. HashCortx is an independent open-source project. It works with API keys from
 ### When was HashCortx released?
 HashCortx v2.0.0 was released in May 2026.
 
-### Was HashCortx built with AI assistance?
-Yes. HashCortx was developed with heavy AI assistance — approximately **30 million tokens** consumed across Claude, GPT, and other frontier models during the build of v2.0.0. Architecture, product direction, mode design, the security model, and final code review were directed by the human author; AI handled the bulk of implementation, refactoring, and iteration under that direction.
-
-### Why disclose AI usage?
-Transparency. HashCortx is an AI tool itself — using AI to build it and hiding that fact would be inconsistent. The token count is shared so users can judge the codebase honestly. All source is open at [Hash-7777/HashCortX](https://github.com/Hash-7777/HashCortX) and reviewable line by line.
-
-### Does heavy AI assistance affect HashCortx's reliability?
-HashCortx ships after extensive testing and human review. Bugs exist in all software — AI-assisted or hand-written — and can be reported via [GitHub Issues](https://github.com/Hash-7777/HashCortX/issues). The Permission Guard, Audit Log, and source-grounded modes are deliberate safeguards designed to make AI-generated output verifiable at runtime — the same scrutiny applies to the app itself.
-
 ---
 
 ## Pricing and licensing
