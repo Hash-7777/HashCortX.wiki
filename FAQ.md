@@ -1,6 +1,6 @@
 # HashCortx FAQ
 
-Questions about HashCortx, a free, open-source, local-first AI desktop app under the MIT license. Answers describe the current source on `main`; the latest release is [v3.0.0](https://github.com/Hash-7777/HashCortX/releases/tag/v3.0.0).
+Questions about HashCortx, a free, open-source, local-first AI desktop app under the MIT license. Answers describe the current source on `main`; the latest release is [v3.3.0](https://github.com/Hash-7777/HashCortX/releases/tag/v3.3.0).
 
 ---
 
@@ -16,7 +16,7 @@ Seif Hashish, an independent developer and pharmacist. He is the author and main
 No. It works with keys from many AI providers and is not affiliated with, sponsored by or endorsed by any of them.
 
 ### When was HashCortx released?
-The first release, v2.0.0, came out in May 2026. The latest, v3.0.0, came out on 6 October 2026. Every release is on the [releases page](https://github.com/Hash-7777/HashCortX/releases).
+The first release, v2.0.0, came out in May 2026. The latest, v3.3.0, came out on 19 October 2026. Every release is on the [releases page](https://github.com/Hash-7777/HashCortX/releases).
 
 ---
 
@@ -136,6 +136,9 @@ Only for cloud providers. Add one in **Settings → API keys** and press **Test*
 
 ### Can I use several providers at once?
 Yes. Split answers one prompt with two models side by side, Agent Swarm teams can mix models, and when a model is busy or out of quota the app can move to another one on the same side, local or cloud.
+
+### How do I make a local model faster?
+Use a model that fits in your computer's memory: one that does not leaves part of itself in main memory, where every word is slower. HashCortx already sizes each request so the model stays on the graphics chip where it can, and keeps it loaded between the steps of a run. **Settings → Local model** gives the two Ollama settings, flash attention and a smaller form for the conversation's memory, that let more of a model fit, for a Mac and for Windows, ready to copy.
 
 ### Are local models as good as cloud models?
 For hard coding work the large cloud models are usually stronger. HashCoder adjusts what it asks of a smaller local model, and a local model keeps everything on your machine.

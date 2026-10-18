@@ -4,13 +4,13 @@
 
 - **Repository:** [Hash-7777/HashCortX](https://github.com/Hash-7777/HashCortX)
 - **License:** MIT
-- **Latest release:** [v3.0.0, the harness release](https://github.com/Hash-7777/HashCortX/releases/tag/v3.0.0) (6 October 2026)
+- **Latest release:** [v3.3.0, the focus release](https://github.com/Hash-7777/HashCortX/releases/tag/v3.3.0) (19 October 2026)
 - **Runs on:** macOS on Apple Silicon (built and used daily) and Windows 10 (tested). Linux builds and passes CI but has not been run by anyone yet. Intel Macs and Linux build from source.
 - **Download size:** the macOS DMG is about 42 MB, most of it the search model for the local knowledge base.
 - **Built with:** Tauri v2, Rust and plain JavaScript, with no bundler and no minified app code.
 - **Author:** Seif Hashish
 
-This wiki describes the current source on `main`. Anything newer than v3.0.0 is listed under Unreleased in the [changelog](https://github.com/Hash-7777/HashCortX/blob/main/CHANGELOG.md) and arrives with the next release.
+This wiki describes the current source on `main`. Anything newer than v3.3.0 is listed under Unreleased in the [changelog](https://github.com/Hash-7777/HashCortX/blob/main/CHANGELOG.md) and arrives with the next release.
 
 ---
 
@@ -18,7 +18,7 @@ This wiki describes the current source on `main`. Anything newer than v3.0.0 is 
 
 | Workspace | What it does |
 |---|---|
-| **Chats** | Every provider in one conversation, with projects, attachments, memory and a local knowledge base |
+| **Chats** | Every provider in one conversation, with projects, attachments, memory, a local knowledge base, a queue for messages sent while a model works, and versions of every edited message and regenerated answer |
 | **HashCoder** | A coding agent on your real project: file tree, diffs you keep or undo, a terminal, and a harness that checks its work |
 | **Agent Swarm** | Teams of agents on any mix of models, built on a canvas, started from a template or designed from your task |
 | **3D Forge** | Describe a part and get a dimensioned solid, in colour, exported as STL, OBJ, 3MF or STEP in millimetres |
@@ -37,6 +37,8 @@ The nine built-in agents: HashCortx, HashCortx Lite, Researcher, Deep Research, 
 Twenty-one cloud providers, with your own keys: Anthropic, OpenAI, Google Gemini, xAI (Grok), DeepSeek, Mistral AI, Moonshot (Kimi), Alibaba Qwen, Z.ai (GLM), Groq, Cerebras, SambaNova, NVIDIA, OpenRouter, Together AI, Fireworks AI, Hugging Face, DeepInfra, Novita, Venice and Cloudflare.
 
 On your own machine: **Ollama**, and any other local model app or server that answers in the common chat format, found on its usual port or one you name. With a local model the whole app works with the network off, except the Python sandbox's first start.
+
+A local model is kept on your graphics chip where it fits: the app sizes each request's window to what keeps it there, measured after every answer, and keeps the model loaded between the steps of a HashCoder run. Smaller models read one line per tool, and a model without tool calling of its own answers in one shape that Ollama holds it to. **Settings → Local model** gives the two Ollama settings that let more of a model fit, for a Mac and for Windows.
 
 ---
 
