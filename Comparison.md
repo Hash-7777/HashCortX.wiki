@@ -20,11 +20,11 @@ HashCortx is often compared with AI coding tools. This page says what kind of to
 
 ## What HashCortx is built around
 
-- **A separate workspace, not an editor.** It does not replace your editor. HashCoder works on the project folder you open, with its own file tree, diffs you keep or undo, and a terminal.
-- **Many providers, your own keys.** Twenty-one cloud providers and any local model on Ollama or another local model app, switched freely, side by side in Split, or mixed within one Agent Swarm team.
-- **Local first.** No HashCortx server, no telemetry, no account. With a local model, chat, HashCoder, the knowledge base and 3D Forge work with the network off.
-- **More than coding.** Agent teams on a canvas, a 3D CAD forge that exports STL, OBJ, 3MF and STEP, an ERP builder, a finance reader whose figures are worked out by the app, a code sandbox, nine built-in agents and a local knowledge base.
-- **Checks instead of trust.** HashCoder runs your tests, reads a site the way a browser does and sends itself back for what it missed; commands, deletions, web pages and anything outside your project ask first, and every decision is logged.
+- **A separate workspace, not an editor.** It does not replace your editor. HashGentic works on the project folder you open, with its own file tree, diffs you keep or undo, and a terminal.
+- **Many providers, your own keys.** Twenty-two cloud providers and any local model on Ollama or another local model app, switched freely, side by side in Split, or mixed within one Agent Swarm team.
+- **Local first.** No HashCortx server, no telemetry, no account. With a local model, chat, HashGentic, the knowledge base and 3D Forge work with the network off.
+- **More than coding.** Agent teams on a canvas, a 3D CAD forge that exports STL, OBJ, 3MF and STEP, an ERP builder with a shop's till, a finance reader whose figures are worked out by the app, a code sandbox, nine built-in agents and a local knowledge base.
+- **Checks instead of trust.** HashGentic runs your tests, reads a site the way a browser does and sends itself back for what it missed; commands, deletions, web pages and anything outside your project ask first, and every decision is logged. The agent's commands run in a sandbox on macOS, Linux and Windows.
 
 ---
 
@@ -39,10 +39,11 @@ HashCortx is often compared with AI coding tools. This page says what kind of to
 ## Honest limitations
 
 - HashCortx is younger than most tools on this page, with a smaller community.
-- macOS on Apple Silicon and Windows 10 are the systems it has been run on. Linux builds and passes CI but has not been run by anyone yet.
+- It is used daily on a Mac with an Apple chip. On Windows, Linux and Intel Macs it is opened and used by automatic checks, with less daily use behind it.
+- The sandbox on Windows is weaker than those on macOS and Linux, so commands there ask as before.
 - The build is not code-signed, so macOS and Windows warn on first launch.
 - API keys are stored unencrypted in the app's own folder, protected by your user account.
-- It is not an editor: there is no inline autocomplete as you type.
+- It is not an editor: there is no code completion inside a file as you type.
 
 No tool on this page, HashCortx included, is the best at everything.
 
